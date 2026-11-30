@@ -233,10 +233,10 @@ BW
 The Stone Army
 #FFFFFF 0 0
 
-The Overlord
+The Overlord (Dragon Form)
 The Overlord
 1
-https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Overlord.png
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/OverlordDragon.png
 BW
 
 General Kozu
@@ -255,6 +255,34 @@ The Stone Army
 The Stone Army
 3
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/StoneArmy.png
+BW
+
+
+The Nindroids
+#FFFFFF 0 0
+
+The Overlord
+The Overlord
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Overlord.png
+BW
+
+General Cryptor
+Cryptor
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Cryptor.png
+BW
+
+Nindroid
+Nindroid
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Nindroid.png
+BW
+
+Min-Droid
+Min-Droid
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/MinDroid.png
 BW
 
 
@@ -607,12 +635,6 @@ Ultra Dragon
 Ultra
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Ultradragon.png
-BW
-
-The Overlord (Dragon Form)
-The Overlord
-1
-https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/OverlordDragon.png
 BW
 
 The Golden Dragon
