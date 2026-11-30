@@ -23,7 +23,7 @@ Cole
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Cole.png
 BW
 
-Zane
+Zane Julien
 Zane
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Zane.png
@@ -125,6 +125,12 @@ BW
 The First Spinjitzu Master's Family
 #FFFFFF 0 0
 
+Master Wu
+Wu
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Wu.png
+BW
+
 Lord Garmadon
 Garmadon
 1
@@ -141,12 +147,6 @@ The First Spinjitzu Master
 First Spinjitzu Master
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/FirstSpinjitsuMaster.png
-BW
-
-Master Wu
-Wu
-1
-https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Wu.png
 BW
 
 
@@ -992,17 +992,35 @@ https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/n
 BW
 
 
-Babies
+Youngsters
 #FFFFFF 0 0
 
 Kai
-Baby Kai
+Young Kai
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/BabyKai.png
 BW
 
+Jay Walker
+Young Jay
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/BabyJay.png
+BW
+
+Cole
+Young Cole
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/BabyCole.png
+BW
+
+Zane Julien
+Young Zane
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/BabyZane.png
+BW
+
 Nya
-Baby Nya
+Young Nya
 0
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/BabyNya.png
 BW
