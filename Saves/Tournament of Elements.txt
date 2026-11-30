@@ -285,6 +285,12 @@ Min-Droid
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/MinDroid.png
 BW
 
+Techno Wu
+Techno Wu
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/TechWu.png
+BW
+
 
 Anacondrai Warriors
 #FFFFFF 0 0
