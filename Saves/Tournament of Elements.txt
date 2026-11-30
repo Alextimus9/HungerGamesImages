@@ -29,6 +29,12 @@ Zane
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Zane.png
 BW
 
+Lloyd Montgomery Garmadon
+Lloyd
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Lloyd.png
+BW
+
 Nya
 Nya
 0
@@ -135,12 +141,6 @@ The First Spinjitzu Master
 First Spinjitzu Master
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/FirstSpinjitsuMaster.png
-BW
-
-Lloyd Montgomery Garmadon
-Lloyd
-1
-https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Lloyd.png
 BW
 
 Master Wu
@@ -468,6 +468,74 @@ https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/n
 BW
 
 
+The Finders
+#FFFFFF 0 0
+
+Geo
+Geo
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Geo.png
+BW
+
+Bonzle
+Bonzle
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Bonzle.png
+BW
+
+Fritz
+Fritz
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Fritz.png
+BW
+
+Spitz
+Spitz
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Spitz.png
+BW
+
+
+The Forbidden Five
+#FFFFFF 0 0
+
+Nokt
+Nokt
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Nokt.png
+BW
+
+Rox
+Rox
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Rox.png
+BW
+
+Zarkt
+Zarkt
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Zarkt.png
+BW
+
+Drix
+Drix
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Drix.png
+BW
+
+Kur
+Kur
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Kur.png
+BW
+
+Thunderfang
+Thunderfang
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Thunderfang.png
+BW
+
+
 NGTV News
 #FFFFFF 0 0
 
@@ -577,6 +645,88 @@ Grief Bringer
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/GriefBringer.png
 BW
 
+Zanth
+Zanth
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Zanth.png
+BW
+
+Jiro
+Jiro
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Jiro.png
+BW
+
+Master Egalt
+Egalt
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Egalt.png
+BW
+
+Master Rontu
+Rontu
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Rontu.png
+BW
+
+Arc Dragon of Focus
+Arc Dragon of Focus
+2
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/ArcDragonOfFocus.png
+BW
+
+Arc Dragon of Life
+Arc Dragon of Life
+2
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/ArcDragonOfLife.png
+BW
+
+
+The Source Dragons
+#FFFFFF 0 0
+
+Balance
+Balance
+4
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Balance.png
+BW
+
+Energy
+Energy
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Energy.png
+BW
+
+Flow
+Flow
+4
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Flow.png
+BW
+
+Focus
+Focus
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Focus.png
+BW
+
+Life
+Life
+4
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Life.png
+BW
+
+Motion
+Motion
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Motion.png
+BW
+
+Strength
+Strength
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Strength.png
+BW
+
 
 Friends
 #FFFFFF 0 0
@@ -647,16 +797,46 @@ Benthomaar
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Benthomaar.png
 BW
 
+Gandalaria
+Gandalaria
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Gandalaria.png
+BW
+
+Roby
+Roby
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Roby.png
+BW
+
+Zeatrix Vespasian-Orus
+Zeatrix
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Zeatrix.png
+BW
+
+Lee
+Lee
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Lee.png
+BW
+
+Zilvar
+Zilvar
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Zilvar.png
+BW
+
+Beniro
+Beniro
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Beniro.png
+BW
+
 Wu's Chicken
 Wu's Chicken
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/WusChicken.png
-BW
-
-Lloyd Montgomery Garmadon
-Lloyd
-1
-https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/LegoMovieLloyd.png
 BW
 
 
@@ -697,6 +877,18 @@ King Kalmaar
 Kalmaar
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Kalmaar.png
+BW
+
+Beatrix Vespasian-Orus
+Beatrix
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Beatrix.png
+BW
+
+Lord Ras
+Ras
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Ras.png
 BW
 
 
@@ -757,6 +949,48 @@ Dr. Julien
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/DrJulien.png
 BW
 
+Barry Nived
+Barry
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Barry.png
+BW
+
+Jenny Nived
+Jenny
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Jenny.png
+BW
+
+Sora's Dad
+Sora's Dad
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/SorasDad.png
+BW
+
+Sora's Mom
+Sora's Mom
+0
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/SorasMom.png
+BW
+
+Caregiver Bot
+Caregiver Bot
+2
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/CaregiverBot.png
+BW
+
+Heatwave
+Heatwave
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Heatwave.png
+BW
+
+Sir Reginald Slitherbottom
+Reggie
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/Reggie.png
+BW
+
 
 Babies
 #FFFFFF 0 0
@@ -783,6 +1017,34 @@ Lloyd Montgomery Garmadon
 Baby Lloyd
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/BabyLloyd.png
+BW
+
+
+Other Lloyds
+#FFFFFF 0 0
+
+Lloyd Montgomery Garmadon
+Lloyd
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/LegoMovieLloyd.png
+BW
+
+Young Lloyd
+Young Lloyd
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/YoungLloyd.png
+BW
+
+Tween Lloyd
+Tween Lloyd
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/TweenLloyd.png
+BW
+
+Enemy Lloyd
+Enemy Lloyd
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/EnemyLloyd.png
 BW
 
 
