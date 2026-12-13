@@ -1047,6 +1047,12 @@ Young Zane
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/BabyZane.png
 BW
 
+Lloyd Montgomery Garmadon
+Young Lloyd
+1
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/BabyLloyd.png
+BW
+
 Nya
 Young Nya
 0
@@ -1057,12 +1063,6 @@ Little Master Wu
 Baby Wu
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/BabyWu.png
-BW
-
-Lloyd Montgomery Garmadon
-Baby Lloyd
-1
-https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/BabyLloyd.png
 BW
 
 
