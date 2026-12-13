@@ -1070,7 +1070,7 @@ Other Lloyds
 #FFFFFF 0 0
 
 Lloyd Montgomery Garmadon
-Lloyd
+LEGO Movie Lloyd
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/LegoMovieLloyd.png
 BW
@@ -1098,49 +1098,49 @@ The Secret Ninja Force
 #FFFFFF 0 0
 
 Lloyd Montgomery Garmadon
-Lloyd
+Movie Lloyd
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/MovieLloyd.png
 BW
 
 Kai
-Kai
+Movie Kai
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/MovieKai.png
 BW
 
 Jay Walker
-Jay
+Movie Jay
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/MovieJay.png
 BW
 
 Cole
-Cole
+Movie Cole
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/MovieCole.png
 BW
 
-Zane
-Zane
+Zane Julien
+Movie Zane
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/MovieZane.png
 BW
 
 Nya
-Nya
+Movie Nya
 0
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/MovieNya.png
 BW
 
 Master Wu
-Master Wu
+Movie Wu
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/MovieWu.png
 BW
 
 Lord Garmadon
-Garmadon
+Movie Garmadon
 1
 https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/ninjago/MovieGarmadon.png
 BW
