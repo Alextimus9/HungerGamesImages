@@ -941,7 +941,7 @@ Hank McCoy
 Beast
 1
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Beast.png?raw=true
-BW
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/BeastDead.png?raw=true
 
 Kurt Wagner
 Nightcrawler
