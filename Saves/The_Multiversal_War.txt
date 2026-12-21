@@ -1,5 +1,5 @@
 The Multiversal War
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/logo.png
+https://raw.githubusercontent.com/Alextimus9/HungerGamesImages/refs/heads/main/MCU/logo.png
 
 
 The Avengers
@@ -211,10 +211,16 @@ Agatha
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Agatha.png?raw=true
 BW
 
-Billy and Tommy Maximoff
-Billy and Tommy
-3
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/BillyAndTommy.png?raw=true
+Billy Maximoff
+Billy
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Billy.png?raw=true
+BW
+
+Tommy Maximoff
+Tommy
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Tommy.png?raw=true
 BW
 
 Xu Xialing
@@ -227,12 +233,6 @@ Xu Wenwu
 Wenwu
 1
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Wenwu.png?raw=true
-BW
-
-The Great Protector
-Great Protector
-4
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/GreatDragonThingie.png?raw=true
 BW
 
 
@@ -306,7 +306,7 @@ https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Karun.png?raw=true
 BW
 
 
-The Thunderbolts*
+The New Avengerz
 #FFFFFF 0 0
 
 James Buchanan Barnes
@@ -339,17 +339,11 @@ Ghost
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Ghost.png?raw=true
 BW
 
-Antonia Dreykov
-Taskmaster
-0
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Taskmaster.png?raw=true
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Void.png?raw=true
-
 Robert Reynolds
 Bob
 1
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Bob.png?raw=true
-BW
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Void.png?raw=true
 
 Contessa Valentina Allegra de la Fontaine
 Val
@@ -361,7 +355,7 @@ BW
 Wakanda
 #FFFFFF 0 0
 
-T'Challa
+King T'Challa
 Black Panther
 1
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/BlackPanther.png?raw=true
@@ -373,7 +367,7 @@ Shuri
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Shuri.png?raw=true
 BW
 
-M'Baku
+King M'Baku
 M'Baku
 1
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/MBaku.png?raw=true
@@ -385,7 +379,7 @@ Okoye
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Okeye.png?raw=true
 BW
 
-Ramonda
+Queen Ramonda
 Ramonda
 0
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Ramonda.png?raw=true
@@ -425,6 +419,12 @@ The Thing
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/TheThing.png?raw=true
 BW
 
+Franklin Richards
+Franklin
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Franklin.png?raw=true
+BW
+
 HERBIE
 HERBIE
 1
@@ -445,6 +445,12 @@ Jennifer Walters
 She-Hulk
 0
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/SheHulk.png?raw=true
+BW
+
+The Vision
+Vision
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/WhiteVIsion.png?raw=true
 BW
 
 Kamala Khan
@@ -469,12 +475,6 @@ Marc Spector/Steven Grant
 Moon Knight
 1
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/MoonKnight.png?raw=true
-BW
-
-Layla El-Faouly
-Layla
-0
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Layla.png?raw=true
 BW
 
 Kate Bishop
@@ -547,12 +547,6 @@ Kid Loki
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/KidLoki.png?raw=true
 BW
 
-Loki Laufeyson
-Boastful Loki
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/BoastfulLoki.png?raw=true
-BW
-
 Alligator Loki
 Alligator Loki
 1
@@ -567,6 +561,12 @@ Mobius M. Mobius
 Mobius
 1
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Mobius.png?raw=true
+BW
+
+Ouroboros
+O.B.
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/OB.png?raw=true
 BW
 
 Judge Ravonna Renslayer
@@ -585,6 +585,12 @@ Hunter B-15
 Hunter B-15
 0
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/B16.png?raw=true
+BW
+
+Victor Timely
+Victor Timely
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/VictorTimely.png?raw=true
 BW
 
 
@@ -634,48 +640,14 @@ https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/ChitariArmy.png?ra
 BW
 
 
-Kang Variants
+Godly Beings
 #FFFFFF 0 0
-
-Kang the Conqueror
-Kang
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Kang.png?raw=true
-BW
 
 He Who Remains
 He Who Remains
 1
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/HeWhoRemains.png?raw=true
 BW
-
-Immortus
-Immortus
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Immortus.png?raw=true
-BW
-
-Rama-Tut
-Rama-Tut
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/RamaTut.png?raw=true
-BW
-
-Scarlet Centurion
-Scarlet Centurion
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/ScarletCenturion.png?raw=true
-Bw
-
-Victor Timely
-Victor Timely
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/VictorTimely.png?raw=true
-BW
-
-
-Godly Beings
-#FFFFFF 0 0
 
 Uatu the Watcher
 Uatu
@@ -789,6 +761,12 @@ Klaue
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Klaue.png?raw=true
 BW
 
+Kang the Conqueror
+Kang
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Kang.png?raw=true
+BW
+
 Darren Cross
 MODOK
 1
@@ -819,27 +797,21 @@ High Evolutionary
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/HighEvolutionary.png?raw=true
 BW
 
+Jocasta
+Jocasta
+0
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Jocasta.png?raw=true
+BW
+
+Victor Von Doom
+Doctor Doom
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Doom.png?raw=true
+BW
+
 
 Other Characters
 #FFFFFF 0 0
-
-Luis
-Luis
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Luis.png?raw=true
-BW
-
-The Van
-The Van
-2
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Van.png?raw=true
-BW
-
-White Vision
-White Vision
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/WhiteVision.png?raw=true
-BW
 
 Korg
 Korg
@@ -851,6 +823,18 @@ Peggy Carter
 Peggy
 0
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Peggy.png?raw=true
+BW
+
+Luis
+Luis
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Luis.png?raw=true
+BW
+
+The Van
+The Van
+2
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Van.png?raw=true
 BW
 
 Pietro Maximoff
@@ -895,12 +879,6 @@ J.J.J.
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/JJJ.png?raw=true
 BW
 
-Bruno Carrelli
-Bruno
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Bruno.png?raw=true
-BW
-
 The Barton Family
 Hawkeye's Family
 3
@@ -913,16 +891,86 @@ Trevor
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Trevor.png?raw=true
 BW
 
-Silver Surfer
+Antonia Dreykov
+Taskmaster
+0
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Taskmaster.png?raw=true
+BW
+
+Frank Castle
+Punisher
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Punisher.png?raw=true
+BW
+
+Jean Grey
+Jean Grey
+0
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/JeanGrey.png?raw=true
+BW
+
+Shalla-Bal
 Silver Surfer
 0
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/SilverSurfer.png?raw=true
 BW
 
-Stan Lee
-Stan Lee
+
+X-Men (Earth-10005)
+#FFFFFF 0 0
+
+Logan
+Wolverine
 1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/StanLee.png?raw=true
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Wolverine.png?raw=true
+BW
+
+Scott Summers
+Cyclops
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Cyclops.png?raw=true
+BW
+
+Remy LeBeau
+Gambit
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Gambit.png?raw=true
+BW
+
+Hank McCoy
+Beast
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Beast.png?raw=true
+BW
+
+Kurt Wagner
+Nightcrawler
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Nightcrawler.png?raw=true
+BW
+
+Raven Darkhölme
+Mystique
+0
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Mystique.png?raw=true
+BW
+
+Professor Charles Xavier
+Professor X
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/ProfessorX.png?raw=true
+BW
+
+Erik Lehnsherr
+Magneto
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Magneto.png?raw=true
+BW
+
+Wade Wilson
+Deadpool
+1
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Deadpool.png?raw=true
 BW
 
 
@@ -965,44 +1013,14 @@ America Chavez
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/America.png?raw=true
 BW
 
-Professor Charles Xavier
-Professor X
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/ProfessorX.png?raw=true
-BW
-
 Peggy Carter
 Captain Carter
 0
 https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Carter.png?raw=true
 BW
 
-Reed Richards
-Mr. Fantastic
+Tony Stark
+Superior Iron Man
 1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/MrFantastic838.png?raw=true
-BW
-
-Blackagar Boltagon
-Black Bolt
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/BlackBolt.png?raw=true
-BW
-
-Wade Wilson
-Deadpool
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Deadpool.png?raw=true
-BW
-
-Logan
-Wolverine
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Wolverine.png?raw=true
-BW
-
-Remy LeBeau
-Gambit
-1
-https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/Gambit.png?raw=true
+https://github.com/Alextimus9/HungerGamesImages/blob/main/MCU/SuperiorIronMan.png?raw=true
 BW
